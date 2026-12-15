@@ -1,0 +1,11 @@
+
+__pycache__/
+.venv/
+venv/
+dataset/*.csv
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.pth
+outputs/
